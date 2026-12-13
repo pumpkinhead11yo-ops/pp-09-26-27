@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет – My Body Room</title>
+  <meta name="description" content="Личный кабинет My Body Room: записи на процедуры, история и статусы заявок.">
+  <link rel="icon" type="image/png" href="/favicon.png?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero" style="padding-bottom:clamp(22px,3vw,38px)">
+      <div class="container">
+        <span class="eyebrow reveal">Личный кабинет</span>
+        <h1 class="h1 reveal reveal-delay-1" style="margin-top:16px;font-size:clamp(44px,6vw,92px)">Твоё <span class="accent">пространство</span></h1>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="profile-head reveal" id="profile-head">
+          <div class="profile-user">
+            <span class="profile-avatar" id="profile-avatar">M</span>
+            <div>
+              <h1 id="profile-name">Загрузка…</h1>
+              <p id="profile-phone"></p>
+            </div>
+          </div>
+          <div class="chips" id="profile-actions">
+            <a class="btn btn-ghost" href="/services.html">Записаться</a>
+            <button class="btn btn-ghost" type="button" data-logout>Выйти</button>
+          </div>
+        </div>
+
+        <div class="profile-grid">
+          <div class="panel reveal">
+            <div class="panel-head">
+              <h2>Мои записи</h2>
+              <span class="tag" id="bookings-count">0</span>
+            </div>
+            <div id="bookings-list">
+              <div class="empty-state">Загружаем записи…</div>
+            </div>
+          </div>
+
+          <div class="panel reveal reveal-delay-1">
+            <div class="panel-head">
+              <h2>Поддержка</h2>
+            </div>
+            <div class="contact-list">
+              <div class="contact-row">
+                <span class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a14 14 0 0 0 6 6l1.4-2 4 1.5v3c0 1.1-.9 2-2 2A17.5 17.5 0 0 1 3.5 5.5c0-1.1.9-2 2-2Z"/></svg>
+                </span>
+                <div><b>Позвонить</b><a href="tel:+79228772977">+7 922 877-29-77</a></div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11l6 2 2 6 3-5 5 3 2-13Z"/></svg>
+                </span>
+                <div><b>WhatsApp</b><a href="https://wa.me/79228772977" target="_blank" rel="noopener">Написать в WhatsApp</a></div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                </span>
+                <div><b>Адрес</b><p>Оренбург, Салмышская, 67/2</p></div>
+              </div>
+            </div>
+            <a class="btn btn-terra" style="margin-top:22px" href="/contacts.html">Связаться</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <div id="taskbar"></div>
+
+  <script src="/js/app.js" defer></script>
+  <script src="/js/profile.js" defer></script>
+</body>
+</html>

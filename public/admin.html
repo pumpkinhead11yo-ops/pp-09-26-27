@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Админ-панель – My Body Room</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/png" href="/favicon.png?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body class="admin-body">
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="adm-shell">
+    <aside class="adm-side">
+      <a class="adm-brand" href="/">
+        <img class="brand-logo" src="/images/logo-mark.png" alt="" aria-hidden="true" decoding="async">
+        <span class="adm-brand-text">
+          <b>My Body Room</b>
+          <span>admin panel</span>
+        </span>
+      </a>
+
+      <nav class="adm-nav" id="adm-nav" aria-label="Разделы админ-панели">
+        <button type="button" data-section="overview" class="is-active">Обзор</button>
+        <button type="button" data-section="services">Услуги <span class="adm-badge" id="badge-services">0</span></button>
+        <button type="button" data-section="categories">Категории <span class="adm-badge" id="badge-categories">0</span></button>
+        <button type="button" data-section="bookings">Записи <span class="adm-badge" id="badge-bookings">0</span></button>
+        <button type="button" data-section="reviews">Отзывы <span class="adm-badge" id="badge-reviews">0</span></button>
+        <button type="button" data-section="contacts">Сообщения <span class="adm-badge" id="badge-contacts">0</span></button>
+        <button type="button" data-section="users">Пользователи <span class="adm-badge" id="badge-users">0</span></button>
+      </nav>
+
+      <div class="adm-side-foot">
+        <div class="adm-user">
+          <span class="profile-avatar" id="adm-avatar">A</span>
+          <div>
+            <b id="adm-user-name">Администратор</b>
+            <span>Полный доступ</span>
+          </div>
+        </div>
+        <a class="btn btn-ghost" href="/">На сайт</a>
+        <button class="btn btn-ghost" type="button" data-logout>Выйти</button>
+      </div>
+    </aside>
+
+    <main class="adm-main">
+      <header class="adm-top">
+        <div>
+          <span class="eyebrow">Управление студией</span>
+          <h1 id="adm-title">Обзор</h1>
+        </div>
+        <div class="adm-top-actions">
+          <a class="btn btn-ghost" href="/services.html">Открыть каталог</a>
+          <button class="btn btn-terra" type="button" id="adm-primary">Добавить услугу</button>
+        </div>
+      </header>
+
+      <div id="adm-content">
+        <div class="adm-loading">Загружаем данные…</div>
+      </div>
+    </main>
+  </div>
+
+  <div class="adm-modal" id="adm-modal" aria-hidden="true" role="dialog" aria-modal="true"></div>
+
+  <script src="/js/app.js" defer></script>
+  <script src="/js/admin.js" defer></script>
+</body>
+</html>

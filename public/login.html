@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход – My Body Room</title>
+  <meta name="description" content="Вход и регистрация в студии My Body Room. Личный кабинет с записями и историей процедур.">
+  <link rel="icon" type="image/png" href="/favicon.png?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header id="site-header"></header>
+
+  <main class="auth-wrap">
+    <aside class="auth-side">
+      <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1200&q=80" alt="Атмосфера студии My Body Room">
+      <h1>Твой <span class="accent">кабинет</span></h1>
+      <p>Записи, история процедур и любимые услуги – всё в одном месте.</p>
+    </aside>
+
+    <section class="auth-main">
+      <div class="auth-box">
+        <span class="eyebrow">My Body Room</span>
+        <h2 id="auth-title" style="margin-top:14px">С возвращением</h2>
+
+        <div class="auth-tabs" id="auth-tabs">
+          <button class="auth-tab is-active" type="button" data-tab="login">Вход</button>
+          <button class="auth-tab" type="button" data-tab="register">Регистрация</button>
+        </div>
+
+        <form class="auth-form is-active" id="login-form" data-panel="login">
+          <div class="form-grid" style="grid-template-columns:1fr">
+            <div class="field">
+              <label for="login-phone">Телефон</label>
+              <input id="login-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+7 900 000-00-00">
+            </div>
+            <div class="field">
+              <label for="login-password">Пароль</label>
+              <input id="login-password" name="password" type="password" autocomplete="current-password" required placeholder="••••••">
+            </div>
+          </div>
+          <button class="btn btn-terra" type="submit">Войти</button>
+        </form>
+
+        <form class="auth-form" id="register-form" data-panel="register">
+          <div class="form-grid" style="grid-template-columns:1fr">
+            <div class="field">
+              <label for="register-name">Имя</label>
+              <input id="register-name" name="name" autocomplete="name" required placeholder="Как тебя зовут">
+            </div>
+            <div class="field">
+              <label for="register-phone">Телефон</label>
+              <input id="register-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+7 900 000-00-00">
+            </div>
+            <div class="field">
+              <label for="register-email">Email</label>
+              <input id="register-email" name="email" type="email" autocomplete="email" placeholder="you@example.ru">
+            </div>
+            <div class="field">
+              <label for="register-password">Пароль</label>
+              <input id="register-password" name="password" type="password" autocomplete="new-password" required minlength="6" placeholder="Минимум 6 символов">
+            </div>
+          </div>
+          <button class="btn btn-terra" type="submit">Создать аккаунт</button>
+        </form>
+
+        <p class="auth-alt">Нажимая кнопку, ты соглашаешься на обработку персональных данных.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="taskbar"></div>
+
+  <script src="/js/app.js" defer></script>
+  <script src="/js/login.js" defer></script>
+</body>
+</html>
