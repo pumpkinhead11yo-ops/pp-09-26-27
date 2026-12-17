@@ -1,13 +1,13 @@
 body.admin-body {
   background: var(--cream);
   min-height: 100vh;
-  padding: ;
+  padding: clamp(10px, 1.6vw, 22px);
 }
 
 .adm-shell {
   display: grid;
   grid-template-columns: 274px minmax(0, 1fr);
-  gap: ;
+  gap: clamp(12px, 1.6vw, 22px);
   width: min(1560px, 100%);
   margin-inline: auto;
   align-items: start;
@@ -19,13 +19,13 @@ body.admin-body {
 
 .adm-side {
   position: sticky;
-  top: ;
+  top: clamp(10px, 1.6vw, 22px);
   display: flex;
   flex-direction: column;
   gap: 22px;
-  min-height: calc(100vh - );
-  padding: ;
-  border-radius: ;
+  min-height: calc(100vh - clamp(20px, 3.2vw, 44px));
+  padding: clamp(18px, 1.8vw, 26px);
+  border-radius: clamp(24px, 2.4vw, 34px);
   background: rgba(255, 253, 249, .72);
   border: 1px solid rgba(255, 255, 255, .8);
   box-shadow: var(--shadow-sm);
@@ -146,7 +146,7 @@ body.admin-body {
 
 .adm-main {
   min-width: 0;
-  padding:   40px;
+  padding: clamp(6px, 1vw, 14px) clamp(2px, .6vw, 10px) 40px;
 }
 
 .adm-top {
@@ -155,12 +155,12 @@ body.admin-body {
   align-items: flex-end;
   justify-content: space-between;
   gap: 18px;
-  padding:  0 ;
+  padding: clamp(10px, 1.4vw, 18px) 0 clamp(20px, 2.4vw, 32px);
 }
 
 .adm-top h1 {
   margin-top: 10px;
-  font-size: ;
+  font-size: clamp(34px, 4.4vw, 64px);
   font-weight: 600;
   letter-spacing: -.055em;
   line-height: .92;
@@ -180,7 +180,7 @@ body.admin-body {
 .adm-stats {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: ;
+  gap: clamp(10px, 1.2vw, 16px);
 }
 
 .adm-stat {
@@ -188,8 +188,8 @@ body.admin-body {
   flex-direction: column;
   justify-content: space-between;
   gap: 22px;
-  min-height: ;
-  padding: ;
+  min-height: clamp(140px, 13vw, 190px);
+  padding: clamp(18px, 1.8vw, 26px);
   border-radius: var(--radius);
   background: var(--paper);
   border: 1px solid var(--line);
@@ -202,7 +202,7 @@ body.admin-body {
 }
 
 .adm-stat b {
-  font-size: ;
+  font-size: clamp(36px, 3.8vw, 56px);
   font-weight: 600;
   letter-spacing: -.06em;
   line-height: .9;
@@ -230,8 +230,8 @@ body.admin-body {
 }
 
 .adm-card {
-  margin-top: ;
-  padding: ;
+  margin-top: clamp(14px, 1.8vw, 24px);
+  padding: clamp(16px, 1.8vw, 26px);
   border-radius: var(--radius);
   background: rgba(255, 253, 249, .78);
   border: 1px solid rgba(255, 255, 255, .82);
@@ -249,7 +249,7 @@ body.admin-body {
 }
 
 .adm-card-head h2 {
-  font-size: ;
+  font-size: clamp(20px, 1.9vw, 28px);
   font-weight: 600;
   letter-spacing: -.04em;
 }
@@ -453,7 +453,7 @@ body.admin-body {
 .adm-split {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: ;
+  gap: clamp(12px, 1.6vw, 20px);
 }
 
 .adm-modal {
@@ -479,8 +479,8 @@ body.admin-body {
   width: min(640px, 100%);
   max-height: calc(100vh - 40px);
   overflow-y: auto;
-  padding: ;
-  border-radius: ;
+  padding: clamp(20px, 2.4vw, 32px);
+  border-radius: clamp(24px, 2.6vw, 34px);
   background: var(--paper);
   box-shadow: var(--shadow);
   transform: translateY(18px) scale(.98);
@@ -500,7 +500,7 @@ body.admin-body {
 }
 
 .adm-modal-head h2 {
-  font-size: ;
+  font-size: clamp(24px, 2.6vw, 36px);
   font-weight: 600;
   letter-spacing: -.045em;
   line-height: 1;
@@ -562,11 +562,179 @@ body.admin-body {
   text-align: center;
 }
 
+@media (max-width: 1080px) {
+  .adm-shell {
+    grid-template-columns: 1fr;
+  }
+  .adm-side {
+    position: relative;
+    top: 0;
+    min-height: 0;
+    gap: 12px;
+    padding: 14px;
+    border-radius: 24px;
+  }
+  .adm-brand {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+  .adm-nav {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .adm-nav button {
+    min-height: 44px;
+    padding: 0 12px;
+    border-radius: 12px;
+    font-size: 13px;
+  }
+  .adm-nav button:hover {
+    transform: none;
+  }
+  .adm-side-foot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 0;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+  }
+  .adm-side-foot .btn {
+    min-height: 42px;
+  }
+  .adm-user {
+    display: none;
+  }
+}
 
+@media (max-width: 760px) {
+  .adm-main {
+    padding-bottom: 32px;
+  }
+  .adm-top {
+    padding: 4px 0 16px;
+  }
+  .adm-top h1 {
+    font-size: clamp(30px, 8vw, 46px);
+  }
+  .adm-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    padding: 12px;
+  }
+  .adm-row.is-head {
+    display: none;
+  }
+  .adm-media,
+  .adm-row > .adm-title {
+    flex: 1 1 100%;
+  }
+  .adm-cell {
+    flex: 0 1 auto;
+  }
+  .adm-cell.is-price {
+    margin-left: auto;
+  }
+  .adm-row.is-review .adm-cell,
+  .adm-row.is-contact .adm-cell {
+    flex: 1 1 100%;
+  }
+  .adm-actions {
+    flex: 1 1 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 6px;
+  }
+  .adm-actions .adm-select {
+    flex: 1 1 140px;
+    width: auto;
+    min-width: 0;
+  }
+  .adm-actions .adm-icon-btn {
+    flex: 1 1 0;
+    min-width: 44px;
+    height: 44px;
+  }
+  .adm-tags {
+    flex: 1 1 100%;
+  }
+  .adm-card-head .btn {
+    width: 100%;
+  }
+}
 
-
-
-
-
-
-
+@media (max-width: 640px) {
+  body.admin-body {
+    padding: 10px;
+  }
+  .adm-side {
+    gap: 10px;
+    padding: 12px;
+    border-radius: 20px;
+  }
+  .adm-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .adm-nav button {
+    gap: 6px;
+    padding: 0 10px;
+  }
+  .adm-nav .adm-badge {
+    min-width: 20px;
+    height: 20px;
+    padding: 0 6px;
+    font-size: 10px;
+  }
+  .adm-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .adm-top-actions {
+    width: 100%;
+  }
+  .adm-top-actions .btn {
+    flex: 1 1 140px;
+  }
+  .adm-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .adm-stat {
+    min-height: 104px;
+    gap: 12px;
+    padding: 14px;
+    border-radius: 18px;
+  }
+  .adm-stat b {
+    font-size: clamp(28px, 9vw, 38px);
+  }
+  .adm-stat span {
+    font-size: 12px;
+  }
+  .adm-split {
+    grid-template-columns: 1fr;
+  }
+  .adm-card {
+    padding: 14px;
+    border-radius: 20px;
+  }
+  .adm-modal {
+    padding: 10px;
+  }
+  .adm-modal-card {
+    max-height: calc(100vh - 20px);
+    max-height: calc(100dvh - 20px);
+    padding: 18px 16px;
+    border-radius: 22px;
+  }
+  .adm-modal-head h2 {
+    font-size: 24px;
+  }
+  .adm-modal-foot .btn {
+    flex: 1;
+  }
+}
